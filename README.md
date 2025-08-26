@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Digital File Tracker
 
 A comprehensive role-based digital file tracking system built with React and Vite. This application provides secure file management with distinct user roles and department-based access control.
@@ -119,3 +120,7 @@ This project is licensed under the MIT License.
 ## Support
 
 For support and questions, please open an issue in the GitHub repository.
+=======
+# Digital-File-Tracker-System
+A role-based web application built with the MERN stack that digitalizes file management by enabling secure creation, transfer, tracking, and verification of files with real-time monitoring, audit logs, and barcode-based identification to improve efficiency, transparency, and data security.
+>>>>>>> 1727e8095b841ca62738c83f77261491e1bcf211
